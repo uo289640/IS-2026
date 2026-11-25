@@ -28,5 +28,8 @@ def create_app(config_name):
     # Blueprint METRICAS
     from .metrics import metrics as metrics_blueprint
     app.register_blueprint(metrics_blueprint)
+
+    from .bienvenido import bienvenido_bp
+    app.register_blueprint(bienvenido_bp)
     
     return app
