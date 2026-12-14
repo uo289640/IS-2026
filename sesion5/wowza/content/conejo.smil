@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<smil title="conejo">
+  <body>
+    <switch>
+      <video height="240" src="mp4:conejo_300.mp4" system-bitrate="302623" width="424">
+        <param name="videoBitrate" value="170819" valuetype="data"/>
+        <param name="audioBitrate" value="131804" valuetype="data"/>
+      </video>
+      <video height="360" src="mp4:conejo_450.mp4" system-bitrate="476257" width="640">
+        <param name="videoBitrate" value="344453" valuetype="data"/>
+        <param name="audioBitrate" value="131804" valuetype="data"/>
+      </video>
+      <video height="480" src="mp4:conejo_750.mp4" system-bitrate="776078" width="854">
+        <param name="videoBitrate" value="644274" valuetype="data"/>
+        <param name="audioBitrate" value="131804" valuetype="data"/>
+      </video>
+      <video height="720" src="mp4:conejo_1100.mp4" system-bitrate="1125523" width="1280">
+        <param name="videoBitrate" value="993719" valuetype="data"/>
+        <param name="audioBitrate" value="131804" valuetype="data"/>
+      </video>
+    </switch>
+  </body>
+</smil>

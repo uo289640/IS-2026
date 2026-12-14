@@ -2,3 +2,9 @@ basedatos/
 paramikoenv/
 descargas_sftp/
 fichero1.txt
+*.mp4
+*.zip
+
+sesion5/wowza/tv.mp4
+sesion6/prosody/data/
+sesion6/prosody/etc/prosody/certs/*.key
