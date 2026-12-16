@@ -72,5 +72,14 @@
                 android:onClick="onClickToEuros"
                 android:text="@string/button_to_euros" />
         </LinearLayout>
+
+        <TextView
+            android:id="@+id/textViewExchangeInfo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="1 EUR = 1.16 USD (por defecto)"
+            android:textAlignment="center"
+            android:textSize="14sp" />
     </LinearLayout>
 </androidx.constraintlayout.widget.ConstraintLayout>
